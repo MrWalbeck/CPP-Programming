@@ -229,7 +229,7 @@ int main() {
  <p><b>For Windows, Linux and MacOS</b><br>
 
 * Install `VSCode` by going to there official website, <a href="https://code.visualstudio.com/">VSCode</a>
-* Install `Red Panda C++` by going to there official website, <a href="https://sourceforge.net/projects/redpanda-cpp/">Red Panda C++</a>
+* Install <a href="https://github.com/Embarcadero/Dev-Cpp/releases/download/v6.3/Embarcadero_Dev-Cpp_6.3_TDM-GCC_9.2_Setup.exe">Embarcadero Dev-C++ 6.3</a> (Windows `.exe`, includes TDM-GCC 9.2).
  </p>
  <p>
   <b>For Andriod OS</b><br>
