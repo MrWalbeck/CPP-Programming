@@ -1,217 +1,199 @@
-# 🚀 Programming Fundamentals (COC1071) — Day 04
+# Programming Fundamentals (COC1071) · Day 3
+## Loops: make C++ repeat
 
-## 🔁 Looping Mastery & Iteration Control
+[Course folder](../../Course/README.md) · [Repository home](../../README.md)
 
-> 📘 **Course:** Programming Fundamentals  
-> 🏷 **Code:** COC1071  
-> 💻 **Language:** C++  
-> 🎯 **Focus:** Practical Application of Loops & Iteration  
+A loop does a job again and again, so you do not have to write the same line ten times. Today: the three loops, and loops inside loops.
 
----
+## Lessons
 
-## 📂 Overview
-
-Welcome to **Day 4** of the *C++ From Scratch* journey! 🚀  
-
-In this session, we learn about **loops**, which allow us to execute a block of code multiple times without rewriting it.
+- [for: count for me](#for-count-for-me)
+- [while: repeat while a rule is true](#while-repeat-while-a-rule-is-true)
+- [do-while: run at least once](#do-while-run-at-least-once)
+- [Loops inside loops](#loops-inside-loops)
+- [Practice](#practice)
 
 ---
 
-## 📚 Topics Covered
+## for: count for me
 
-- `for` loop  
-- `while` loop  
-- `do-while` loop  
-- Nested loops  
+A `for` loop has three parts: where to start, whether to keep going, and how to step. This loop starts at 1, prints the count, adds 1, and stops after 5.
 
----
-
-## 🔹 1. for Loop
-
-### 📌 Explanation
-
-The `for` loop is used when the number of iterations is already known.  
-It has three parts: initialization, condition, and update.
-
-### 📌 Syntax
-
-```cpp
-for (initialization; condition; update)
-{
-    // code block
-}
-```
-
-### 💡 Example
+**Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../../Course/01%20-%20Basics/README.md#start-here).
 
 ```cpp
 #include <iostream>
 using namespace std;
 
-int main()
-{
-    for (int i = 1; i <= 5; i++)
-    {
-        cout << i << endl;
+int main() {
+    for (int count = 1; count <= 5; count++) {
+        cout << count << '\n';
     }
     return 0;
 }
 ```
 
-👉 This loop starts from 1 and prints numbers up to 5.
+**What the program prints:**
 
----
-
-## 🔹 2. while Loop
-
-### 📌 Explanation
-
-The `while` loop is used when the number of iterations is not known.  
-It runs as long as the condition is true.
-
-### 📌 Syntax
-
-```cpp
-while (condition)
-{
-    // code block
-}
+```text
+1
+2
+3
+4
+5
 ```
 
-### 💡 Example
+**Change one thing:** Start at 0. The program should count from 0 to 5.
+
+## while: repeat while a rule is true
+
+A `while` loop checks its rule first. If the rule is true, the body runs, then the rule is checked again. If the rule is false at the start, the body never runs.
 
 ```cpp
 #include <iostream>
 using namespace std;
 
-int main()
-{
-    int i = 1;
-
-    while (i <= 5)
-    {
-        cout << i << endl;
-        i++;
+int main() {
+    int count = 1;
+    while (count <= 3) {
+        cout << count << '\n';
+        count++;
     }
     return 0;
 }
 ```
 
-👉 The loop continues until the condition becomes false.
+**What the program prints:**
 
----
-
-## 🔹 3. do-while Loop
-
-### 📌 Explanation
-
-The `do-while` loop executes the code **at least once**, even if the condition is false.
-
-### 📌 Syntax
-
-```cpp
-do
-{
-    // code block
-} while (condition);
+```text
+1
+2
+3
 ```
 
-### 💡 Example
+Without `count++` the rule would stay true forever and the program would never stop. A loop that never stops is called an infinite loop.
+
+**Change one thing:** Change the 3 to 10. The loop should count to 10.
+
+## do-while: run at least once
+
+A `do-while` loop checks its rule after the body, so the body always runs at least once, even when the rule is false from the start.
 
 ```cpp
 #include <iostream>
 using namespace std;
 
-int main()
-{
-    int i = 1;
-
-    do
-    {
-        cout << i << endl;
-        i++;
-    } while (i <= 5);
-
+int main() {
+    int count = 10;
+    do {
+        cout << "Runs once\n";
+        count++;
+    } while (count <= 3);
     return 0;
 }
 ```
 
-👉 Code runs first, then condition is checked.
+**What the program prints:**
 
----
+```text
+Runs once
+```
 
-## 🔁 Nested Loops
+The rule `count <= 3` is false right away, but the body still ran once. With a plain `while`, it would have run zero times.
 
-### 📌 Explanation
+**Change one thing:** Start count at 1. You should see the line three times.
 
-A nested loop means a loop inside another loop.  
-It is commonly used for patterns, tables, and complex logic.
+## Loops inside loops
 
----
+A loop can sit inside another loop. The inner loop runs fully for every step of the outer loop. This is how patterns and tables are made.
 
-### 💡 Example 1: Star Pattern
+**Star pattern.** The outer loop picks the row; the inner loop prints that many stars.
 
 ```cpp
 #include <iostream>
 using namespace std;
 
-int main()
-{
-    for (int i = 1; i <= 3; i++)
-    {
-        for (int j = 1; j <= 3; j++)
-        {
-            cout << "* ";
+int main() {
+    for (int row = 1; row <= 3; row++) {
+        for (int star = 1; star <= row; star++) {
+            cout << "*";
         }
-        cout << endl;
+        cout << '\n';
     }
     return 0;
 }
 ```
 
-👉 Outer loop controls rows, inner loop controls columns.
+**What the program prints:**
 
----
+```text
+*
+**
+***
+```
 
-### 💡 Example 2: Number Pattern
+**Number triangle.** Instead of printing a star, print the inner loop's count.
 
 ```cpp
 #include <iostream>
 using namespace std;
 
-int main()
-{
-    for (int i = 1; i <= 3; i++)
-    {
-        for (int j = 1; j <= i; j++)
-        {
-            cout << j << " ";
+int main() {
+    for (int row = 1; row <= 3; row++) {
+        for (int number = 1; number <= row; number++) {
+            if (number > 1) {
+                cout << ' ';
+            }
+            cout << number;
         }
-        cout << endl;
+        cout << '\n';
     }
     return 0;
 }
 ```
 
-👉 Inner loop runs according to outer loop value.
+**What the program prints:**
 
----
+```text
+1
+1 2
+1 2 3
+```
 
-## ✅ Summary
+**Multiplication table.** Both loops count to 3, and each spot holds row times column.
 
-- Loops help repeat code efficiently  
-- `for` loop → when iterations are known  
-- `while` loop → condition-based loop  
-- `do-while` → runs at least once  
-- Nested loops → used for patterns and complex logic  
+```cpp
+#include <iostream>
+using namespace std;
 
----
+int main() {
+    for (int row = 1; row <= 3; row++) {
+        for (int col = 1; col <= 3; col++) {
+            if (col > 1) {
+                cout << ' ';
+            }
+            cout << row * col;
+        }
+        cout << '\n';
+    }
+    return 0;
+}
+```
 
-## 🧠 Practice Suggestions
+**What the program prints:**
 
-- Print numbers from 1 to 100  
-- Print even/odd numbers  
-- Create multiplication tables  
-- Make star patterns  
+```text
+1 2 3
+2 4 6
+3 6 9
+```
 
----
+**Change one thing:** Make the table 4 by 4. The last row should be 4 8 12 16.
+
+## Practice
+
+Try each question yourself first: [Loops homework](Loops_Cpp_Homework.txt).
+
+Lecture notes are in [Lectures & Notes](Lectures%20%26%20Notes/).
+
+**Up next:** [Day 4 · Practice test](../Day%204/README.md)

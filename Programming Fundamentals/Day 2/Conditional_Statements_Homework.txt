@@ -1,89 +1,27 @@
-============================================================
-        C++ CONDITIONAL STATEMENTS – HOMEWORK
-============================================================
+Programming Fundamentals: Day 2 homework
 
+1. Calculator with if-else-if
 
-1) CALCULATOR USING IF-ELSE-IF
-------------------------------------------------------------
-Develop a calculator that can handle two numbers.
+Read two numbers and one operator (+, -, *, or /). Use if-else-if to choose the operation. Print a message for an unknown operator or division by zero. Try 7 / 2 and 7 / 0.
 
-The calculator should perform the following operations 
-using IF-ELSE-IF statements:
+2. Practice combining conditions
 
-* Addition
-* Subtraction
-* Multiplication
-* Division
+These are fictional classroom rules, not real bank policy. Read age in years, income, and an M or F category. M is eligible only when age is above 25 and income is above 25,000. F is eligible only when age is above 30 and income is above 20,000. The cutoffs are strict: 30 years does not pass the F age rule. Print whether the input is eligible.
 
+3. Calculator with switch
 
-2) BANK LOAN ELIGIBILITY PROGRAM
-------------------------------------------------------------
-A bank provides loans under the following conditions:
+Read two numbers and one operator (+, -, *, or /). Use one case per operator. Use default for an unknown operator, and check for zero before dividing. Try 7 / 2 and 7 / 0.
 
-* If the customer is MALE, his age must be more than 25
-  and his salary must be more than 25,000.
+4. Grade message: uppercase only
 
-* If the customer is FEMALE, her age must be more than 30
-  and her income must be more than 20,000.
+Read one uppercase letter. Use switch to print A: Excellent, B: Very Good, C: Good, D: Poor, or F: Fail. Use default to reject any other input. Try A, F, and E.
 
-PROGRAM REQUIREMENTS:
-- Ask the user to enter:
-  Age
-  Gender (M/F)
-  Income
-- Check whether he/she is eligible for a loan or not.
+5. Grade message: uppercase or lowercase
 
+Read one letter. Use adjacent switch labels so A/a prints Excellent, B/b prints Very Good, C/c prints Good, D/d prints Poor, and F/f prints Fail. Reject other letters. Try a, F, and e.
 
-3) CALCULATOR USING SWITCH STATEMENT
-------------------------------------------------------------
-Develop a calculator that can handle two numbers.
+6. Salary deduction
 
-The calculator should perform the following operations 
-using the SWITCH statement:
+Read the employee name and a nonnegative salary in rupees. Below Rs. 10,000, deduct nothing. From Rs. 10,000 up to but not including Rs. 20,000, deduct Rs. 1,000. From Rs. 20,000 up, deduct 7% of the salary. Print the remaining pay to two decimal places.
 
-* Addition
-* Subtraction
-* Multiplication
-* Division
-
-
-4) GRADE MESSAGE PROGRAM (UPPERCASE ONLY)
-------------------------------------------------------------
-Write a program that takes a grade as input from the user
-and displays a message according to the following criteria:
-
-* If grade is 'A' then display "Excellent"
-* If grade is 'B' then display "Very Good"
-* If grade is 'C' then display "Good"
-* If grade is 'D' then display "Poor"
-* If grade is 'F' then display "Fail"
-
-
-5) GRADE MESSAGE PROGRAM (UPPERCASE AND LOWERCASE)
-------------------------------------------------------------
-Write a program that takes a grade as input from the user
-and displays a message according to the following criteria:
-
-* If grade is 'A' or 'a' then display "Excellent"
-* If grade is 'B' or 'b' then display "Very Good"
-* If grade is 'C' or 'c' then display "Good"
-* If grade is 'D' or 'd' then display "Poor"
-* If grade is 'F' or 'f' then display "Fail"
-
-
-6) SALARY DEDUCTION PROGRAM
-------------------------------------------------------------
-In a company, there are deductions from employees' salaries
-for a fund. The deduction rules are:
-
-* Salary less than Rs. 10,000 → No deduction
-* Salary between Rs. 10,000 and Rs. 20,000 → Deduct Rs. 1,000
-* Salary equal to or more than Rs. 20,000 → Deduct 7%
-
-PROGRAM REQUIREMENTS:
-- Input employee name and salary from the user.
-- After applying the deduction, display:
-
-  Hello Name! Your net payable amount is 12000
-
-============================================================
+Try Rs. 9,999, Rs. 10,000, and Rs. 20,000. The net amounts are 9999.00, 9000.00, and 18600.00.

@@ -1,40 +1,26 @@
 #include <iostream>
 using namespace std;
-int main()
-{
-    char grade;
-    cout << "Enter your Grade: ";
-    cin >> grade;
 
-    switch (grade)
-    {
-    case 'A':
-    case 'a':
-        cout << "Excellent";
-        break;
-
-    case 'B':
-    case 'b':
-        cout << "Very Good";
-        break;
-    case 'C':
-    case 'c':
-        cout << "Good";
-        break;
-
-    case 'D':
-    case 'd':
-        cout << "Poor";
-        break;
-
-    case 'F':
-    case 'f':
-        cout << "Fail";
-        break;
-
-    default:
-        cout << "Invalid grade entered. Please enter a grade between A and D, or F.";
+int main() {
+    char grade = ' ';
+    cout << "Enter a grade:\n";
+    if (!(cin >> grade)) {
+        cout << "No grade entered.\n";
+        return 1;
     }
 
+    switch (grade) {
+        case 'A':
+        case 'a': cout << "Excellent\n"; break;
+        case 'B':
+        case 'b': cout << "Very Good\n"; break;
+        case 'C':
+        case 'c': cout << "Good\n"; break;
+        case 'D':
+        case 'd': cout << "Poor\n"; break;
+        case 'F':
+        case 'f': cout << "Fail\n"; break;
+        default: cout << "Invalid grade.\n"; return 1;
+    }
     return 0;
 }
