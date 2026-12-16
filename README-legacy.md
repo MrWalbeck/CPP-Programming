@@ -229,7 +229,7 @@ int main() {
  <p><b>For Windows, Linux and MacOS</b><br>
 
 * Install `VSCode` by going to there official website, <a href="https://code.visualstudio.com/">VSCode</a>
-* Install `Dev C++` by going to there official website, <a href="https://www.dev-cpp.com/">Dev C++</a>
+* Install `Red Panda C++` by going to there official website, <a href="https://sourceforge.net/projects/redpanda-cpp/">Red Panda C++</a>
  </p>
  <p>
   <b>For Andriod OS</b><br>
