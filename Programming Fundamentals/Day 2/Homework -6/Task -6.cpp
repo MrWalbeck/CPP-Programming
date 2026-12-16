@@ -1,23 +1,26 @@
 #include <iostream>
+#include <iomanip>
+#include <string>
 using namespace std;
-int main()
-{
+
+int main() {
     string name;
-    int salary;
-    cout << "Enter your Name: ";
-    cin >> name;
-    cout << "Enter your Salary: ";
-    cin >> salary;
-    if (salary < 10000)
-    {
-        cout << "Hello " << name << "! Your net payable amount is " << salary;
+    double salary = 0;
+    cout << "Enter your name:\n";
+    getline(cin, name);
+    cout << "Enter your salary in rupees:\n";
+    if (name.empty() || !(cin >> salary) || salary < 0) {
+        cout << "Enter a name and a nonnegative salary.\n";
+        return 1;
     }
-    else if (salary >= 10000 && salary < 20000)
-    {
-        cout << "Hello " << name << "! Your net payable amount is " << salary - 1000;
+
+    double deduction = 0;
+    if (salary >= 20000) {
+        deduction = salary * 0.07;
+    } else if (salary >= 10000) {
+        deduction = 1000;
     }
-    else
-    {
-        cout << "Hello " << name << "! Your net payable amount is " << salary - (salary * 0.07);
-    }
+    cout << fixed << setprecision(2);
+    cout << "Hello " << name << "! Your net payable amount is " << salary - deduction << '\n';
+    return 0;
 }

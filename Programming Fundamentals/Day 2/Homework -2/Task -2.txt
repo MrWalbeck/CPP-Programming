@@ -1,5 +1,3 @@
-* A bank gives loan in two situations
-If customer is male and his age is more than 25 and his salary is more than 25000
-If customer is a female and her age is more than 30 and her income is 20000
+Practice combining conditions
 
-* Program: Ask user to enter age, gender(M/F) and income. Check whether he\she is eligible to get loan or not.
+These are fictional classroom rules, not real bank policy. Read age in years, income, and an M or F category. M is eligible only when age is above 25 and income is above 25,000. F is eligible only when age is above 30 and income is above 20,000. The cutoffs are strict: 30 years does not pass the F age rule. Print whether the input is eligible.

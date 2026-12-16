@@ -1,1 +1,3 @@
-Develop a calculator which is able to handle two numbers. The calculator can perform addition, subtraction, multiplication, and division if-else-if.
+Calculator with if-else-if
+
+Read two numbers and one operator (+, -, *, or /). Use if-else-if to choose the operation. Print a message for an unknown operator or division by zero. Try 7 / 2 and 7 / 0.

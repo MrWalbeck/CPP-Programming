@@ -1,44 +1,25 @@
 #include <iostream>
 using namespace std;
 
-int main()
-{
-    char op;
-    int num1, num2;
-
-    cout << "Enter your 1st Value: ";
-    cin >> num1;
-
-    cout << "Enter Operator (+ - * /): ";
-    cin >> op;
-
-    cout << "Enter your 2nd Value: ";
-    cin >> num2;
-
-    switch (op)
-    {
-    case '+':
-        cout << num1 << " + " << num2 << " = " << num1 + num2;
-        break;
-
-    case '-':
-        cout << num1 << " - " << num2 << " = " << num1 - num2;
-        break;
-
-    case '*':
-        cout << num1 << " * " << num2 << " = " << num1 * num2;
-        break;
-
-    case '/':
-        if (num2 != 0)
-            cout << num1 << " / " << num2 << " = " << num1 / num2;
-        else
-            cout << "Division by zero is not allowed!";
-        break;
-
-    default:
-        cout << "You Entered Invalid Operator!";
+int main() {
+    double first = 0;
+    double second = 0;
+    char operation = ' ';
+    cout << "Enter an expression, such as 7 / 2:\n";
+    if (!(cin >> first >> operation >> second)) {
+        cout << "Enter a number, an operator, then another number.\n";
+        return 1;
     }
-
+    if (operation == '/' && second == 0) {
+        cout << "Cannot divide by zero.\n";
+        return 1;
+    }
+    switch (operation) {
+        case '+': cout << first + second << '\n'; break;
+        case '-': cout << first - second << '\n'; break;
+        case '*': cout << first * second << '\n'; break;
+        case '/': cout << first / second << '\n'; break;
+        default: cout << "Unknown operator.\n"; return 1;
+    }
     return 0;
 }

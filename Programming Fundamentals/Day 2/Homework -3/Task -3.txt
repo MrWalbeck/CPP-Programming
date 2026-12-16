@@ -1,1 +1,3 @@
-Develop a calculator which is able to handle two numbers. The calculator can perform addition, subtraction, multiplication, and division using switch.
+Calculator with switch
+
+Read two numbers and one operator (+, -, *, or /). Use one case per operator. Use default for an unknown operator, and check for zero before dividing. Try 7 / 2 and 7 / 0.

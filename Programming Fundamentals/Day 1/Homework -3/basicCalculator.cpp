@@ -1,24 +1,17 @@
 #include <iostream>
 using namespace std;
-int main()
-{
-	int num1 = 6;
-	int num2 = 7;
-	int ans;
 
-	ans = num1 + num2;
-	cout << "\nThe 1st Answer is " << ans;
-
-	ans = num1 - num2;
-	cout << "\nThe 2nd Answer is " << ans;
-
-	ans = num1 * num2;
-	cout << "\nThe 3rd Answer is " << ans;
-
-	ans = num1 / num2;
-	cout << "\nThe 4th Answer is " << ans;
-
-	ans = num1 % num2;
-	cout << "\nThe 5th Answer is " << ans;
-	return 0;
+int main() {
+    int first = 6;
+    int second = 7;
+    cout << "Sum: " << first + second << '\n';
+    cout << "Difference: " << first - second << '\n';
+    cout << "Product: " << first * second << '\n';
+    if (second != 0) {
+        cout << "Quotient: " << first / second << '\n';
+        cout << "Remainder: " << first % second << '\n';
+    } else {
+        cout << "Cannot divide by zero.\n";
+    }
+    return 0;
 }

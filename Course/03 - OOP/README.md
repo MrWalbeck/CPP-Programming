@@ -2,6 +2,8 @@
 
 [Course folder](../README.md) · [Repository home](../../README.md)
 
+Start with [Structures](../02%20-%20Functions%20and%20Data/README.md#structures) if you are new to grouping data. Here you will add behaviour to that data, then make several objects that each keep their own state.
+
 ## Lessons
 
 - [Classes & objects](#classes--objects)
@@ -19,7 +21,7 @@
 
 Make two objects from the same plan.
 
-A `class` is a plan for making objects. Each object has its own data. These two players keep different scores.
+A `class` defines a type; an object is one value of that type. Each `Player` has its own `score`. The score is `public`, so `main` can read or change it with a dot, as in `blue.score`.
 
 **Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../01%20-%20Basics/README.md#start-here).
 
@@ -56,7 +58,7 @@ int main() {
 
 Give an object a starting value when it is made.
 
-A constructor runs when you make an object. It has the same name as the class and no return type. This one sets the starting score.
+A constructor sets up an object when you create it. Its name matches the class and it has no return type. In `Player player(4)`, the 4 goes into `start`. The part after the colon, `score(start)`, initializes the member before the constructor body runs.
 
 **Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../01%20-%20Basics/README.md#start-here).
 
@@ -91,7 +93,7 @@ int main() {
 
 Keep a score safe inside the object.
 
-`private` hides the score from code outside the class. A `public` function lets other code add a point without touching the score directly.
+Keep data and the functions that act on it together. `private` stops outside code from changing `score` directly. `addPoint()` changes it; `points() const` reads it. That final `const` says the function does not change this object’s ordinary data.
 
 **Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../01%20-%20Basics/README.md#start-here).
 
@@ -129,7 +131,7 @@ int main() {
 
 See what happens when an object goes away.
 
-A destructor runs when an object is destroyed. Its name starts with `~`. Here a local object goes away at the end of its block, before the next line runs.
+A destructor runs when an object is destroyed. Its name starts with `~`. Here the inner braces create a block. When it ends, the local `lamp` is destroyed before `Done` prints. In real classes, destructors can release resources such as open files.
 
 **Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../01%20-%20Basics/README.md#start-here).
 
@@ -166,7 +168,7 @@ Done
 
 Share one count across all objects.
 
-A `static` class member belongs to the class, not to one object. Here every new badge adds 1 to the same count.
+An ordinary member is stored separately for each object. A `static` member is shared. In this example, both constructor calls update one `total`. Read it through the class with `Badge::total`. This counts the badges created in this example, not how many are still alive.
 
 **Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../01%20-%20Basics/README.md#start-here).
 
@@ -200,7 +202,7 @@ int main() {
 
 Build a class that can reuse a job from another class.
 
-A `Dog` is a kind of `Animal`. With public inheritance, a Dog can use the public jobs an Animal can do. It can have its own jobs, too.
+Public inheritance describes an “is a” relationship: a `Dog` is a kind of `Animal`. The base class `Animal` provides `eat()`. The derived class `Dog` inherits that behaviour and adds `bark()`. Use this relationship when it fits, not only to avoid copying code.
 
 **Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../01%20-%20Basics/README.md#start-here).
 
@@ -239,7 +241,7 @@ Woof!
 
 Ask different animals to speak the same way.
 
-Both animals can `speak()`, but each makes a different sound. `virtual` lets C++ choose the right sound for the actual animal.
+`askToSpeak` takes a reference to an `Animal`, so it can accept a dog or a cat without copying it. `virtual` makes C++ call the implementation for the actual object; `override` tells the compiler to check the match. `= 0` leaves the sound to the derived classes. The virtual destructor makes cleanup safe if a derived object is ever deleted through a base pointer.
 
 **Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../01%20-%20Basics/README.md#start-here).
 
@@ -289,7 +291,7 @@ Meow!
 
 Build an object that remembers a name and a count.
 
-Use a constructor to name your pet. Keep its treat count private. A public function can give it a treat and another can show the count.
+Put the ideas together: the constructor sets the name, private data keeps each pet’s count separate, and the public methods control how you use a pet. Start with one pet, give it two treats, and show its count. Then test two pets and check that changing one does not change the other.
 
 **Try it.** Save this as `hello.cpp`, then build and run it as shown in [Start here](../01%20-%20Basics/README.md#start-here).
 
