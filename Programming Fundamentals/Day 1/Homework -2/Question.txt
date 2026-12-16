@@ -1,3 +1,0 @@
-Print a student profile
-
-Use cout to print four labelled lines: Name, Class, Department, and University. Pick sample information. No keyboard input is needed.

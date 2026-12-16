@@ -1,3 +1,0 @@
-Even or odd (extra exercise)
-
-Read a whole number. Print "Your answer is even" if number % 2 is zero. Otherwise print "Your answer is odd". Try 0, 8, and -7.

@@ -22,7 +22,7 @@
 - **[02 · Functions and data](Course/02%20-%20Functions%20and%20Data/README.md)** · Reuse code, work with lists and text, and group related values.
 - **[03 · Object-oriented programming](Course/03%20-%20OOP/README.md)** · Make classes and objects, then build a small pet project.
 
-[Open the Course folder](Course/) · [Practice labs](Course/README.md#practice-labs) · [Classroom practice](Programming%20Fundamentals/) · [Projects](Projects/) · [Tutorials](Tutorials/)
+[Open the Course folder](Course/) · [Practice labs](Course/README.md#practice-labs) · [Projects](Projects/) · [Tutorials](Tutorials/)
 
 ## Start here
 
@@ -59,12 +59,10 @@ If your compiler is Clang, type `clang++` in place of `g++`.
 
 ## Learning path
 
-1. **[Variables and operators](Programming%20Fundamentals/Day%201/README.md)** · Keep a number and add to it.
-2. **[Input and decisions](Programming%20Fundamentals/Day%202/README.md)** · Make the program choose what to do.
-3. **[Loops](Programming%20Fundamentals/Day%203/README.md)** · Make the program count for you.
-4. **[Practice assessment](Programming%20Fundamentals/Day%204/README.md)** · Try the questions first, then check your answers.
-
-**Continue in the course reader:** Try functions, arrays, strings, pointers, and classes. Build a small pet project to practice OOP.
+1. **[Basics](Course/01%20-%20Basics/README.md)** · Write your first program, then try variables, input, decisions, and loops.
+2. **[Functions and data](Course/02%20-%20Functions%20and%20Data/README.md)** · Reuse code and work with arrays, strings, and structures.
+3. **[Object-oriented programming](Course/03%20-%20OOP/README.md)** · Work with classes and objects, then build a small pet project.
+4. **[Practice labs](Course/README.md#practice-labs)** · Try the exercises, then open the solutions and compare your output.
 
 **Need more practice?** Find examples in the [C++ tutorial](Tutorials/C%2B%2B%20Basic%20Tutorials/Tutorial.md), then try the [practice questions](Tutorials/C%2B%2B%20Basic%20Tutorials/C%2B%2B%20Question%20%26%20Answer.md).
 

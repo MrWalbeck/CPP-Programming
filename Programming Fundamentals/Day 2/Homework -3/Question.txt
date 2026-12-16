@@ -1,3 +1,0 @@
-Marks and grades (extra exercise)
-
-Read five marks, each from 0 to 100: English, Math, Computer, Physics, and Islamiyat. Add them, then calculate the percentage as total / 500.0 * 100. Check the rules in this order: above 80 is A, above 70 is B, above 60 is C, above 50 is D, and everything else is F. For example, exactly 80 is B. Print the total, percentage, and grade.

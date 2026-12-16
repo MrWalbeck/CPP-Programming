@@ -1,3 +1,0 @@
-Calculator with if-else-if
-
-Read two numbers and one operator (+, -, *, or /). Use if-else-if to choose the operation. Print a message for an unknown operator or division by zero. Try 7 / 2 and 7 / 0.

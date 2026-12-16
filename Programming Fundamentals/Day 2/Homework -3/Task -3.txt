@@ -1,3 +1,0 @@
-Calculator with switch
-
-Read two numbers and one operator (+, -, *, or /). Use one case per operator. Use default for an unknown operator, and check for zero before dividing. Try 7 / 2 and 7 / 0.

@@ -1,3 +1,0 @@
-Grade message: uppercase or lowercase
-
-Read one letter. Use adjacent switch labels so A/a prints Excellent, B/b prints Very Good, C/c prints Good, D/d prints Poor, and F/f prints Fail. Reject other letters. Try a, F, and e.

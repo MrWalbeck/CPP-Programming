@@ -1,3 +1,0 @@
-Grade message: uppercase only
-
-Read one uppercase letter. Use switch to print A: Excellent, B: Very Good, C: Good, D: Poor, or F: Fail. Use default to reject any other input. Try A, F, and E.

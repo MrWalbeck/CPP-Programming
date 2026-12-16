@@ -1,3 +1,0 @@
-Practice combining conditions
-
-These are fictional classroom rules, not real bank policy. Read age in years, income, and an M or F category. M is eligible only when age is above 25 and income is above 25,000. F is eligible only when age is above 30 and income is above 20,000. The cutoffs are strict: 30 years does not pass the F age rule. Print whether the input is eligible.

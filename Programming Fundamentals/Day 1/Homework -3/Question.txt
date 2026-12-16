@@ -1,5 +1,0 @@
-Practice arithmetic
-
-Store 6 and 7 in two int variables. Print their sum, difference, product, integer quotient, and remainder.
-
-Expected results, in that order: 13, -1, 42, 0, 6. Keep the second number nonzero. Try 7 and 2 next. Why is the quotient 3 rather than 3.5?

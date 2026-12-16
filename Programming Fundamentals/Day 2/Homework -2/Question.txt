@@ -1,5 +1,0 @@
-Compare two integers (extra exercise)
-
-Read two integers and print exactly one relationship: equal to, greater than, or less than. If the numbers are different, the greater/less message already tells you they are not equal.
-
-Try 5 and 5, 10 and 3, and 2 and 8.
