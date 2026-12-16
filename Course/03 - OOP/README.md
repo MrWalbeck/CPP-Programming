@@ -1,6 +1,6 @@
 # 03 · Object-oriented programming
 
-[Course folder](../README.md) · [Repository home](../../README.md)
+[Course folder](../README.md) · [Repository home](../../README.md) · [Practice exercises](Practice.md)
 
 Start with [Structures](../02%20-%20Functions%20and%20Data/README.md#structures) if you are new to grouping data. Here you will add behaviour to that data, then make several objects that each keep their own state.
 

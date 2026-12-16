@@ -34,7 +34,7 @@ def main():
     for section, (directory, heading) in CHAPTERS.items():
         group = [lesson for lesson in lessons if lesson['section'] == section]
         titles = ([('Start here', 'start-here')] if section == 'Basics' else []) + [(lesson['title'], anchor(lesson['title'])) for lesson in group]
-        contents = [f'# {heading}', '', '[Course folder](../README.md) · [Repository home](../../README.md)', '', '## Lessons', '', *[f'- [{title}](#{slug})' for title, slug in titles], '', '---', '']
+        contents = [f'# {heading}', '', '[Course folder](../README.md) · [Repository home](../../README.md) · [Practice exercises](Practice.md)', '', '## Lessons', '', *[f'- [{title}](#{slug})' for title, slug in titles], '', '---', '']
         if section == 'Object-oriented programming':
             contents[4:4] = ['Start with [Structures](../02%20-%20Functions%20and%20Data/README.md#structures) if you are new to grouping data. Here you will add behaviour to that data, then make several objects that each keep their own state.', '']
         if section == 'Basics':

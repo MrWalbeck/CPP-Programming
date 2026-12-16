@@ -9,6 +9,7 @@
 <p align="center">
   <strong><a href="#start-here">Start here</a></strong> ·
   <a href="#course-folders">Course folders</a> ·
+  <a href="Course/README.md#practice-labs">Practice labs</a> ·
   <a href="#project-gallery">Projects</a> ·
   <a href="C%2B%2B%20Cheatsheet/C%2B%2B%20Cheatsheet.pdf">Cheatsheet (PDF)</a>
 </p>
@@ -21,7 +22,7 @@
 - **[02 · Functions and data](Course/02%20-%20Functions%20and%20Data/README.md)** · Reuse code, work with lists and text, and group related values.
 - **[03 · Object-oriented programming](Course/03%20-%20OOP/README.md)** · Make classes and objects, then build a small pet project.
 
-[Open the Course folder](Course/) · [Classroom practice](Programming%20Fundamentals/) · [Projects](Projects/) · [Tutorials](Tutorials/)
+[Open the Course folder](Course/) · [Practice labs](Course/README.md#practice-labs) · [Classroom practice](Programming%20Fundamentals/) · [Projects](Projects/) · [Tutorials](Tutorials/)
 
 ## Start here
 

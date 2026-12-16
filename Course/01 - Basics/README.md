@@ -1,6 +1,6 @@
 # 01 · Basics
 
-[Course folder](../README.md) · [Repository home](../../README.md)
+[Course folder](../README.md) · [Repository home](../../README.md) · [Practice exercises](Practice.md)
 
 ## Lessons
 

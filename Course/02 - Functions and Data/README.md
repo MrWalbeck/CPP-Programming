@@ -1,6 +1,6 @@
 # 02 · Functions and data
 
-[Course folder](../README.md) · [Repository home](../../README.md)
+[Course folder](../README.md) · [Repository home](../../README.md) · [Practice exercises](Practice.md)
 
 ## Lessons
 
