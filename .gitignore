@@ -1,0 +1,31 @@
+# C++ binaries and compiler output
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.pdb
+*.dSYM/
+/hello
+
+# Local build directories and CMake artifacts
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Local IDE state (keep shared VS Code project settings)
+.vs/
+.idea/
+*.user
+*.suo
+.vscode/*.local.json
